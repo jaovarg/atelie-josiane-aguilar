@@ -74,7 +74,8 @@
 .hero__titulo em { font-style: italic; font-weight: 400; color: var(--vinho-texto); }
 .hero__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espaco-4) var(--espaco-6); }
 .hero__altar { position: relative; justify-self: center; width: min(100%, 340px); isolation: isolate; }
-.hero__nicho { will-change: transform; }
+.hero__nicho { }
+@media (min-width: 901px) { .hero__altar { will-change: transform; } }
 .hero__nicho .aj-nicho__janela { box-shadow: var(--sombra-veludo); }
 .hero__raios { position: absolute; left: 50%; top: -14%; width: 150%; aspect-ratio: 1; translate: -50% 0; z-index: -1; color: var(--ouro); opacity: .55; pointer-events: none; }
 .hero__arco { position: absolute; left: -30px; top: -30px; width: calc(100% + 60px); height: calc(100% + 30px); overflow: visible; pointer-events: none; }
@@ -175,13 +176,10 @@
 
 /* ---------- Instagram ---------- */
 .insta { border-top: var(--linha-fina) solid var(--filete); }
-.insta__grade { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--espaco-3); }
-.insta__grade a { display: block; overflow: hidden; position: relative; --f: 0; filter: blur(calc(var(--f) * 1px)); transition: filter .9s cubic-bezier(.16,1,.3,1); }
-.insta__grade a:nth-child(even) { margin-top: var(--espaco-7); }
-.insta__grade a:nth-child(1), .insta__grade a:nth-child(6) { --f: 1.6; }
-.insta__grade a:nth-child(2), .insta__grade a:nth-child(5) { --f: .6; }
-.insta__grade a:hover, .insta__grade a:focus-visible { --f: 0; }
-.insta__grade img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+.insta__grade { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--espaco-4); align-items: start; }
+.insta__grade a { display: block; overflow: hidden; position: relative; box-shadow: var(--sombra-veludo); }
+.insta__grade img { width: 100%; height: auto; aspect-ratio: 480 / 630; object-fit: cover; transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+@media (max-width: 1180px) { .insta__grade { grid-template-columns: repeat(3, 1fr); gap: var(--espaco-5); } }
 .insta__grade a:hover img { transform: scale(1.05); }
 .insta__grade a::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 1px var(--filete); pointer-events: none; }
 
@@ -235,8 +233,7 @@
   .oficio__passo h3 { font-size: 34px; }
   .citacao__frase { font-size: 52px; }
   .sobre { grid-template-columns: 1fr; }
-  .insta__grade { grid-template-columns: repeat(3, 1fr); }
-  .insta__grade a { --f: 0 !important; }
+  .insta__grade { grid-template-columns: repeat(2, 1fr); gap: var(--espaco-4); }
   .santinhos__mesa { flex-direction: column; align-items: center; gap: var(--espaco-7); }
   .santinhos__mesa .aj-santinho { margin-top: 0 !important; --x0: 0% !important; }
   .encomendas__grade { grid-template-columns: 1fr; }
@@ -257,7 +254,6 @@
   .arco__fio, .arco__revela { stroke-dashoffset: 0 !important; transition: none !important; }
   .hero__coroa { opacity: 1 !important; transform: none !important; transition: none !important; }
   .intro { display: none !important; }
-  .insta__grade a { --f: 0 !important; translate: none !important; }
   .oficio__num span { filter: none !important; }
   .aj-peca .aj-nicho__janela::after { display: none; }
   .hero__rolar i::after { animation: none; }
@@ -527,6 +523,7 @@
   var cab = document.getElementById('cab');
   var revelar = [].slice.call(site.querySelectorAll('[data-r]'));
   var nicho = document.getElementById('hero-nicho');
+  var altar = nicho.parentNode;
   var raios = document.getElementById('raios');
   var faixa = document.getElementById('faixa');
   var oficio = document.getElementById('oficio');
@@ -539,8 +536,6 @@
   var frase = document.getElementById('frase');
   var trilhaOl = document.getElementById('trilha');
   var mesa = document.getElementById('mesa');
-  var tiles = [].slice.call(site.querySelectorAll('.insta__grade a'));
-  var prof = [.06, -.035, .045, -.05, .035, -.06];
 
   // Resplendor: raios desenhados em volta da imagem do hero
   var g = document.getElementById('raios-g'), d = '';
@@ -599,7 +594,8 @@
 
     // Hero: a imagem sobe mais devagar que a página; o resplendor gira
     if (st < vh * 1.2) {
-      if (window.innerWidth > 900) nicho.style.transform = 'translate3d(0,' + (st * 0.18).toFixed(1) + 'px,0)';
+      // a peça, a moldura de pedraria, a coroa e a legenda descem juntas
+      altar.style.transform = window.innerWidth > 900 ? 'translate3d(0,' + (st * 0.1).toFixed(1) + 'px,0)' : '';
       raios.style.transform = 'rotate(' + (st * 0.04).toFixed(2) + 'deg)';
     }
     // Faixa de nomes desliza com o rolar
@@ -619,12 +615,6 @@
 
     // Santinhos: depois do leque abrir, o hover volta a ser imediato
     if (mesa.classList.contains('is-in') && !mesa.dataset.solto) { mesa.dataset.solto = '1'; setTimeout(function () { mesa.classList.add('is-solto'); }, 2100); }
-
-    // Instagram: cada post numa profundidade (no máximo 16px)
-    if (window.innerWidth > 900) tiles.forEach(function (a, k) {
-      var c = topoRel(a) + a.offsetHeight / 2 - vh / 2;
-      if (Math.abs(c) < vh) a.style.translate = '0 ' + lim(-c * prof[k], -16, 16).toFixed(1) + 'px';
-    });
 
     // Citação: as palavras acendem conforme a seção atravessa a tela
     var ct = topoRel(citacao);
