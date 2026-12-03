@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="marfim">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ateliê Josiane Aguilar — Arte sacra pintada à mão</title>
+<meta name="description" content="Imagens católicas, presépios e lembranças personalizadas, pintadas à mão uma a uma por Josiane Aguilar. Ateliê on-line em Ipatinga (MG), com envio para todo o Brasil. Orçamentos pelo WhatsApp.">
+<meta name="theme-color" content="#faf3eb">
+<link rel="icon" href="img/simbolo-vinho-ouro.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="canonical" href="https://jaovarg.github.io/atelie-josiane-aguilar/">
+<meta property="og:url" content="https://jaovarg.github.io/atelie-josiane-aguilar/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Ateliê Josiane Aguilar">
+<meta property="og:title" content="Ateliê Josiane Aguilar — Arte sacra pintada à mão">
+<meta property="og:description" content="Imagens católicas e lembranças personalizadas, pintadas à mão uma a uma. Ipatinga (MG), para todo o Brasil.">
+<meta property="og:image" content="https://jaovarg.github.io/atelie-josiane-aguilar/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ateliê Josiane Aguilar: presépio pintado à mão dentro de um arco">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&family=Pinyon+Script&display=swap">
+<link rel="preload" as="image" href="img/presepio-anjo.webp" fetchpriority="high">
+<link rel="stylesheet" href="estilo.css">
+<style>html{scrollbar-color:var(--ouro) var(--fundo-elevado)}html,body{margin:0;background:var(--fundo)}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Ateliê Josiane Aguilar","description":"Arte sacra católica pintada à mão: imagens, presépios, escapulários de porta, pingentes, chaveiros, caixas convite para padrinhos e lembrancinhas de batizado.","founder":{"@type":"Person","name":"Josiane Aguilar"},"telephone":"+55 31 98818-5837","address":{"@type":"PostalAddress","addressLocality":"Ipatinga","addressRegion":"MG","addressCountry":"BR"},"areaServed":{"@type":"Country","name":"Brasil"},"image":"https://jaovarg.github.io/atelie-josiane-aguilar/img/og.jpg","sameAs":["https://www.instagram.com/ateliejosianeaguilar/"],"url":"https://jaovarg.github.io/atelie-josiane-aguilar/"}</script>
+</head>
+<body>
+<style>
+/* ===== Página inicial — estilos próprios da página (usa só tokens) ===== */
+.aj-site { height: var(--altura-site, 100vh); overflow-y: auto; overflow-x: hidden; position: relative; scrollbar-width: thin; scrollbar-color: var(--ouro) var(--fundo-elevado); }
+.aj-site img { display: block; }
+.pular { position: absolute; left: var(--espaco-4); top: var(--espaco-4); z-index: 60; padding: var(--espaco-3) var(--espaco-5); background: var(--vinho); color: var(--sobre-vinho); font-family: var(--font-rotulo); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; transform: translateY(-200%); }
+.pular:focus { transform: none; }
+.aj-site [tabindex="-1"]:focus { outline: none; }
+.aj-site[data-janela] { height: auto; overflow: visible; overflow-x: clip; }
+.aj-site[data-janela] .intro { position: fixed; height: 100vh; height: 100dvh; }
+.aj-site .aj-nicho__janela > img { aspect-ratio: 3 / 5; }
+.aj-site ::selection { background: var(--vinho); color: var(--sobre-vinho); }
+.s-wrap { max-width: 1280px; margin: 0 auto; padding-inline: var(--espaco-8); }
+.site-cab { position: sticky; top: 0; z-index: 20; transition: background-color .4s ease, border-color .4s ease, padding .4s ease; background: transparent; border-bottom-color: transparent; backdrop-filter: none; }
+.site-cab.is-solida { background: color-mix(in srgb, var(--fundo) 90%, transparent); border-bottom-color: var(--filete); backdrop-filter: blur(10px); padding-block: var(--espaco-3); }
+.site-cab .aj-logo__simbolo { width: 34px; }
+.site-cab .aj-logo__assinatura { font-size: 28px; }
+
+/* Revelação ao rolar */
+[data-r] { opacity: 0; transform: translateY(28px); transition: opacity 1s cubic-bezier(.2,.7,.2,1), transform 1.1s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * 90ms); }
+[data-r].is-in { opacity: 1; transform: none; }
+
+/* ---------- Abertura: véu e luz (só na primeira visita) ---------- */
+.intro { position: absolute; inset: 0 0 auto 0; height: var(--altura-site, 100vh); z-index: 50; background: var(--fundo-profundo); display: grid; place-items: center; cursor: pointer; clip-path: inset(0 0 0 0); transition: clip-path 1s cubic-bezier(.65,0,.25,1); }
+.intro[hidden] { display: none; }
+.intro.is-saindo { clip-path: inset(0 0 100% 0); }
+.intro__miolo { display: flex; flex-direction: column; align-items: center; gap: var(--espaco-5); }
+.intro__simbolo { width: 56px; opacity: 0; transform: translateY(10px); transition: opacity .7s ease, transform 1s cubic-bezier(.16,1,.3,1); }
+.intro__nome { font-family: var(--font-assinatura); font-size: 76px; line-height: 1.2; color: var(--ouro-claro); padding-inline: .2em; clip-path: inset(0 100% 0 0); transition: clip-path 1.2s cubic-bezier(.45,.05,.25,1) .2s; }
+.intro__lema { font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .32em; text-transform: uppercase; color: var(--ouro-claro); opacity: 0; transition: opacity .8s ease .9s; }
+.intro.is-ativa .intro__simbolo { opacity: 1; transform: none; }
+.intro.is-ativa .intro__nome { clip-path: inset(0 0 0 0); }
+.intro.is-ativa .intro__lema { opacity: .8; }
+
+/* ---------- Hero ---------- */
+.hero { position: relative; min-height: calc(var(--altura-site, 100vh) - 76px); display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: var(--espaco-8); padding-block: var(--espaco-7) var(--espaco-9); }
+.hero__texto { position: relative; z-index: 2; display: flex; flex-direction: column; gap: var(--espaco-6); }
+.hero__titulo { color: var(--tinta); }
+.hero__titulo .linha { display: block; overflow: hidden; padding-bottom: .08em; }
+.hero__titulo .linha > span { display: inline-block; transform: translateY(105%); transition: transform 1.3s cubic-bezier(.16,.84,.24,1); transition-delay: calc(var(--i, 0) * 140ms + 150ms); }
+.is-pronto .hero__titulo .linha > span { transform: none; }
+.hero__titulo em { font-style: italic; font-weight: 400; color: var(--vinho-texto); }
+.hero__acoes { display: flex; align-items: center; gap: var(--espaco-6); }
+.hero__altar { position: relative; justify-self: center; width: min(100%, 340px); isolation: isolate; }
+.hero__nicho { will-change: transform; }
+.hero__nicho .aj-nicho__janela { box-shadow: var(--sombra-veludo); }
+.hero__raios { position: absolute; left: 50%; top: -14%; width: 150%; aspect-ratio: 1; translate: -50% 0; z-index: -1; color: var(--ouro); opacity: .55; pointer-events: none; }
+.hero__arco { position: absolute; inset: -22px -22px 0 -22px; pointer-events: none; color: var(--ouro); }
+.hero__arco path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2.6s cubic-bezier(.45,.05,.2,1) .5s; }
+.is-pronto .hero__arco path { stroke-dashoffset: 0; }
+.hero__legenda { margin-top: var(--espaco-4); display: flex; justify-content: space-between; gap: var(--espaco-4); }
+.hero__rolar { position: absolute; left: var(--espaco-8); bottom: var(--espaco-6); display: flex; align-items: center; gap: var(--espaco-3); color: var(--tinta-suave); }
+.hero__rolar i { display: block; width: 1px; height: 40px; background: var(--filete); position: relative; overflow: hidden; }
+.hero__rolar i::after { content: ""; position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--ouro-texto); animation: aj-gota 2.2s cubic-bezier(.6,0,.4,1) infinite; }
+@keyframes aj-gota { to { top: 100%; } }
+
+/* ---------- Cabeça de seção ---------- */
+.sec { padding-block: var(--espaco-10); }
+.sec-cabeca { display: grid; grid-template-columns: 1fr 1fr; gap: var(--espaco-8); align-items: end; margin-bottom: var(--espaco-8); }
+.sec-cabeca__titulo { display: flex; flex-direction: column; gap: var(--espaco-4); }
+
+/* ---------- Peças ---------- */
+.pecas__grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--espaco-8) var(--espaco-6); }
+.pecas__grade .aj-peca:nth-child(4n+2), .pecas__grade .aj-peca:nth-child(4n+4) { margin-top: var(--espaco-8); }
+.veu .aj-nicho__janela { clip-path: inset(100% 0 0 0 round 999px 999px 0 0); transition: clip-path 1.4s cubic-bezier(.65,0,.25,1); transition-delay: calc(var(--i, 0) * 110ms + 100ms); }
+.veu.is-in .aj-nicho__janela { clip-path: inset(0 0 0 0 round 999px 999px 0 0); }
+.veu .aj-nicho__janela img { transform: scale(1.18); transition: transform 2s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * 110ms + 100ms); }
+.veu.is-in .aj-nicho__janela img { transform: scale(1); }
+.veu.is-in:hover .aj-nicho__janela img { transform: scale(1.04); transition-delay: 0s; }
+/* reflexo perolado que acompanha o ponteiro */
+.aj-peca .aj-nicho__janela::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at var(--mx, 50%) var(--my, 30%), rgba(255, 246, 226, .7), rgba(255, 246, 226, 0) 42%); mix-blend-mode: soft-light; opacity: 0; transition: opacity .7s ease; }
+@media (hover: hover) { .aj-peca:hover .aj-nicho__janela::after { opacity: 1; } }
+
+/* ---------- Ofício (seção presa ao rolar) ---------- */
+.oficio { position: relative; height: 420vh; height: calc(var(--altura-site, 100vh) * 4.2); background: var(--fundo-elevado); }
+.oficio__palco { position: sticky; top: 0; height: var(--altura-site, 100vh); display: grid; grid-template-columns: .9fr 1.1fr; overflow: hidden; }
+.oficio__esq { padding: var(--espaco-9) var(--espaco-8); display: flex; flex-direction: column; justify-content: space-between; border-right: var(--linha-fina) solid var(--filete); }
+.oficio__num { font-family: var(--font-display); font-weight: 300; font-size: 200px; line-height: .8; color: var(--ouro-texto); position: relative; height: 170px; }
+.oficio__num span { position: absolute; left: 0; bottom: 0; opacity: 0; transform: translateY(30px); filter: blur(10px); transition: opacity .7s ease, transform .9s cubic-bezier(.16,1,.3,1), filter .9s cubic-bezier(.16,1,.3,1); }
+.oficio__num span.is-ativo { opacity: 1; transform: none; filter: none; }
+.oficio__trilha { display: flex; flex-direction: column; gap: var(--espaco-3); }
+.oficio__trilha li { list-style: none; display: grid; grid-template-columns: 36px 1fr; align-items: center; font-family: var(--font-rotulo); font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta-suave); transition: color .4s ease; }
+.oficio__trilha li::before { content: ""; height: 1px; width: 20px; background: currentColor; transition: width .5s cubic-bezier(.2,.7,.2,1); }
+.oficio__trilha li.is-ativo { color: var(--vinho-texto); }
+.oficio__trilha li.is-ativo::before { width: 30px; background: var(--ouro); }
+.oficio__trilha ol { margin: 0; padding: 0 0 0 var(--espaco-5); display: flex; flex-direction: column; gap: var(--espaco-3); position: relative; }
+.oficio__trilha ol::before, .oficio__trilha ol::after { content: ""; position: absolute; left: 0; top: 7px; bottom: 7px; width: 1px; background: var(--filete); }
+.oficio__trilha ol::after { background: var(--ouro); transform-origin: top; transform: scaleY(var(--p, 0)); }
+.oficio__dir { position: relative; overflow: hidden; }
+.oficio__foto { position: absolute; inset: 0; }
+.oficio__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transform-origin: 50% 45%; will-change: transform; }
+.oficio__foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgba(27, 14, 16, .78)); }
+.oficio__passos { position: absolute; left: var(--espaco-8); right: var(--espaco-8); bottom: var(--espaco-8); z-index: 2; color: var(--marfim-fixo); min-height: 180px; }
+.oficio__passo { position: absolute; left: 0; right: 0; bottom: 0; opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+.oficio__passo.is-ativo { opacity: 1; transform: none; }
+.oficio__passo h3 { font-family: var(--font-display); font-size: 48px; line-height: 1.05; font-weight: 500; margin: 0 0 var(--espaco-3); color: var(--marfim-fixo); }
+.oficio__passo p { margin: 0; font-size: 19px; line-height: 1.6; max-width: 30em; color: var(--marfim-fixo); }
+.oficio__barra { position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--ouro); transform-origin: top; transform: scaleY(0); z-index: 3; }
+
+/* Veludo: grão fino nos fundos escuros */
+.citacao, .rodape, .intro { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .78 0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>"); }
+
+/* ---------- Citação ---------- */
+.citacao { background: var(--fundo-profundo); color: var(--marfim-fixo); padding-block: var(--espaco-10); text-align: center; position: relative; overflow: hidden; }
+.citacao__simbolo { width: 64px; margin: 0 auto var(--espaco-7); opacity: .95; }
+.citacao__frase { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 88px; line-height: 1.02; margin: 0 auto; max-width: 11em; }
+.citacao__frase span { opacity: .14; transition: opacity .25s linear; }
+.citacao__frase .ouro { color: var(--ouro-claro); }
+.citacao .aj-filete { color: var(--ouro-claro); margin: var(--espaco-7) auto 0; }
+.citacao__assina { font-family: var(--font-assinatura); font-size: 44px; color: var(--ouro-claro); margin-top: var(--espaco-5); }
+
+/* ---------- Sobre ---------- */
+.sobre { display: grid; grid-template-columns: .8fr 1.2fr; gap: var(--espaco-9); align-items: center; }
+.sobre__foto { max-width: 380px; }
+.sobre__texto { display: flex; flex-direction: column; gap: var(--espaco-5); }
+.sobre__texto .aj-corpo + .aj-corpo { margin-top: 0; }
+.sobre__fatos { display: flex; flex-wrap: wrap; gap: var(--espaco-2) var(--espaco-6); padding-top: var(--espaco-4); border-top: var(--linha-fina) solid var(--filete); }
+.sobre__fatos b { font-family: var(--font-display); font-weight: 500; font-size: 30px; line-height: 1; color: var(--vinho-texto); display: block; }
+.sobre__assina { font-family: var(--font-assinatura); font-size: 52px; color: var(--vinho-texto); line-height: 1; }
+
+/* ---------- Santinhos ---------- */
+.santinhos { background: var(--fundo-elevado); overflow: hidden; }
+.santinhos__mesa { display: flex; justify-content: center; align-items: flex-start; gap: var(--espaco-7); padding-block: var(--espaco-4) var(--espaco-6); }
+.santinhos__mesa .aj-santinho:nth-child(1) { --rot: -6deg; --x0: 105%; margin-top: var(--espaco-7); }
+.santinhos__mesa .aj-santinho:nth-child(2) { --rot: 1.5deg; --x0: 0%; }
+.santinhos__mesa .aj-santinho:nth-child(3) { --rot: 6deg; --x0: -105%; margin-top: var(--espaco-7); }
+.santinhos__mesa:not(.is-in) .aj-santinho { rotate: 0deg; translate: var(--x0) 0; }
+.santinhos__mesa:not(.is-solto) .aj-santinho { transition: rotate 1.5s cubic-bezier(.16,1,.3,1) calc(var(--i, 0) * 120ms + 250ms), translate 1.5s cubic-bezier(.16,1,.3,1) calc(var(--i, 0) * 120ms + 250ms); }
+.santinhos__mesa[data-r] { transform: none; }
+
+/* ---------- Instagram ---------- */
+.insta { border-top: var(--linha-fina) solid var(--filete); }
+.insta__grade { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--espaco-3); }
+.insta__grade a { display: block; overflow: hidden; position: relative; --f: 0; filter: blur(calc(var(--f) * 1px)); transition: filter .9s cubic-bezier(.16,1,.3,1); }
+.insta__grade a:nth-child(even) { margin-top: var(--espaco-7); }
+.insta__grade a:nth-child(1), .insta__grade a:nth-child(6) { --f: 1.6; }
+.insta__grade a:nth-child(2), .insta__grade a:nth-child(5) { --f: .6; }
+.insta__grade a:hover, .insta__grade a:focus-visible { --f: 0; }
+.insta__grade img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+.insta__grade a:hover img { transform: scale(1.05); }
+.insta__grade a::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 1px var(--filete); pointer-events: none; }
+
+/* ---------- Encomendas ---------- */
+.encomendas { background: var(--encarnacao); }
+.encomendas__grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--espaco-6); margin-block: var(--espaco-8); counter-reset: passo; }
+.encomendas__passo { border-top: var(--linha-fina) solid var(--tinta-suave); padding-top: var(--espaco-5); display: flex; flex-direction: column; gap: var(--espaco-3); }
+.encomendas__passo b { font-family: var(--font-display); font-weight: 500; font-size: 28px; line-height: 1.15; }
+.encomendas__passo .aj-rotulo { color: var(--ouro-texto); }
+.encomendas__cta { display: flex; align-items: center; gap: var(--espaco-6); flex-wrap: wrap; }
+.encomendas__opcoes { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: var(--espaco-2) var(--espaco-8); margin: 0 0 var(--espaco-8); padding: 0; list-style: none; font-family: var(--font-display); font-size: 24px; line-height: 1.3; color: var(--tinta); }
+.encomendas__opcoes li::before { content: ""; display: inline-block; width: 6px; height: 6px; rotate: 45deg; background: var(--ouro); margin: 0 var(--espaco-3) .2em 0; vertical-align: middle; }
+.encomendas__pagto { margin: var(--espaco-6) 0 0; color: var(--tinta-suave); }
+
+/* ---------- Rodapé ---------- */
+.rodape { background: var(--fundo-profundo); color: var(--marfim-fixo); padding-top: var(--espaco-9); overflow: hidden; }
+.rodape__marca { font-family: var(--font-assinatura); font-size: clamp(88px, 16.5vw, 250px); line-height: 1; white-space: nowrap; text-align: center; color: var(--ouro-claro); opacity: .13; margin: var(--espaco-6) 0 -.3em; user-select: none; }
+.rodape__grade { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: var(--espaco-8); align-items: start; }
+.rodape h4 { font-family: var(--font-rotulo); font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--ouro-claro); margin: 0 0 var(--espaco-4); font-weight: 500; }
+.rodape a { display: inline-block; color: var(--marfim-fixo); text-decoration: none; font-size: 17px; line-height: 2; }
+.rodape a:hover { color: var(--ouro-claro); }
+.rodape__local { font-size: 17px; line-height: 2; color: var(--ouro-claro); }
+.rodape__fim { margin-top: var(--espaco-8); padding-top: var(--espaco-5); border-top: var(--linha-fina) solid rgba(216, 188, 122, .25); display: flex; justify-content: space-between; font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--ouro-claro); }
+
+/* ---------- Telas menores ---------- */
+@media (max-width: 900px) {
+  .s-wrap { padding-inline: var(--espaco-5); }
+  .site-cab { padding-inline: var(--espaco-5); }
+  .site-cab .aj-cabecalho__nav { display: none; }
+  .site-cab .aj-btn { padding: 10px 14px; font-size: 11px; letter-spacing: .14em; }
+  .site-cab .aj-logo__assinatura { font-size: 24px; }
+  .site-cab .aj-logo__simbolo { width: 28px; }
+  .encomendas__opcoes { grid-template-columns: 1fr; font-size: 21px; }
+  .hero { grid-template-columns: 1fr; padding-top: var(--espaco-6); }
+  .hero__titulo { font-size: 64px; }
+  .hero__altar { width: min(78%, 320px); }
+  .hero__rolar { display: none; }
+  .sec { padding-block: var(--espaco-9); }
+  .sec-cabeca { grid-template-columns: 1fr; gap: var(--espaco-5); }
+  .aj-display-2 { font-size: 44px; }
+  .pecas__grade { grid-template-columns: repeat(2, 1fr); gap: var(--espaco-6) var(--espaco-4); }
+  .pecas__grade .aj-peca:nth-child(4n+4) { margin-top: var(--espaco-8); }
+  .pecas__grade .aj-peca:nth-child(4n+3) { margin-top: 0; }
+  .oficio__palco { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .oficio__esq { padding: calc(var(--espaco-6) + 64px) var(--espaco-5) var(--espaco-6); border-right: 0; flex-direction: row; align-items: end; }
+  .oficio__trilha { display: none; }
+  .oficio__num { font-size: 120px; height: 100px; }
+  .oficio__passos { left: var(--espaco-5); right: var(--espaco-5); bottom: var(--espaco-6); }
+  .oficio__passo h3 { font-size: 34px; }
+  .citacao__frase { font-size: 52px; }
+  .sobre { grid-template-columns: 1fr; }
+  .insta__grade { grid-template-columns: repeat(3, 1fr); }
+  .insta__grade a { --f: 0 !important; }
+  .santinhos__mesa { flex-direction: column; align-items: center; gap: var(--espaco-7); }
+  .santinhos__mesa .aj-santinho { margin-top: 0 !important; --x0: 0% !important; }
+  .encomendas__grade { grid-template-columns: 1fr; }
+  .rodape__grade { grid-template-columns: 1fr; }
+  .intro__nome { font-size: 52px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-r], .hero__titulo .linha > span, .veu .aj-nicho__janela, .veu .aj-nicho__janela img { transition: none !important; opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  .citacao__frase span { opacity: 1 !important; }
+  .hero__arco path { stroke-dashoffset: 0 !important; transition: none !important; }
+  .intro { display: none !important; }
+  .insta__grade a { --f: 0 !important; translate: none !important; }
+  .oficio__num span { filter: none !important; }
+  .aj-peca .aj-nicho__janela::after { display: none; }
+  .hero__rolar i::after { animation: none; }
+}
+</style>
+
+<div class="aj aj-site" id="site" data-janela>
+
+  <div class="intro" id="intro" hidden aria-hidden="true">
+    <div class="intro__miolo">
+      <img class="intro__simbolo" src="img/simbolo-ouro.svg" alt="">
+      <p class="intro__nome">Josiane Aguilar</p>
+      <p class="intro__lema">Fé · Amor · Arte</p>
+    </div>
+  </div>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="aj-cabecalho site-cab" id="cab">
+    <a class="aj-logo" href="#topo" aria-label="Ateliê Josiane Aguilar — início">
+      <img class="aj-logo__simbolo" src="img/simbolo-vinho-ouro.svg" alt="">
+      <span class="aj-logo__nome"><span class="aj-logo__atelie">Ateliê</span><span class="aj-logo__assinatura">Josiane Aguilar</span></span>
+    </a>
+    <nav class="aj-cabecalho__nav" aria-label="Principal">
+      <a href="#pecas">Peças</a><a href="#oficio">Ofício</a><a href="#sobre">Sobre</a><a href="#encomendas">Encomendas</a>
+    </nav>
+    <a class="aj-btn" href="#encomendas">Encomendar</a>
+  </header>
+
+  <main id="conteudo">
+
+  <section class="hero s-wrap" id="topo">
+    <div class="hero__texto">
+      <h1 class="aj-display-1 hero__titulo">
+        <span class="linha"><span style="--i:0">Fé que se</span></span>
+        <span class="linha"><span style="--i:1">faz <em>arte.</em></span></span>
+      </h1>
+      <p class="aj-corpo" data-r style="--i:4">Arte católica pintada à mão, uma peça de cada vez. Imagens e lembranças personalizadas com muito amor para o altar de casa e para os momentos especiais da sua vida.</p>
+      <div class="hero__acoes" data-r style="--i:5">
+        <a class="aj-btn" href="#pecas">Ver as peças</a>
+        <a class="aj-btn aj-btn--link" href="#encomendas">Fazer uma encomenda <span class="aj-btn__seta">→</span></a>
+      </div>
+    </div>
+
+    <div class="hero__altar">
+      <svg class="hero__raios" id="raios" viewBox="-100 -100 200 200" aria-hidden="true">
+        <g stroke="currentColor" stroke-width=".35" fill="none" id="raios-g"></g>
+      </svg>
+      <figure class="aj-nicho hero__nicho" id="hero-nicho">
+        <div class="aj-nicho__janela">
+          <img src="img/presepio-anjo.webp" width="900" height="1500" fetchpriority="high" alt="Presépio sob um arco de pedra: anjo de asas douradas sobre Maria, José e o Menino Jesus, base com pedraria dourada">
+        </div>
+        <div class="aj-nicho__base"></div><div class="aj-nicho__base"></div>
+      </figure>
+      <svg class="hero__arco" viewBox="0 0 100 160" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M1 160V50A49 49 0 0 1 99 50V160" fill="none" stroke="currentColor" stroke-width="1.2" vector-effect="non-scaling-stroke" pathLength="1"/>
+      </svg>
+      <p class="hero__legenda aj-dado" data-r style="--i:6"><span>Presépio do anjo</span><span>pintado à mão</span></p>
+    </div>
+
+    <div class="hero__rolar aj-rotulo"><i></i>Role</div>
+  </section>
+
+  <div class="aj-faixa" aria-hidden="true">
+    <div class="aj-faixa__trilho" id="faixa">
+      <span>Imagens católicas</span><span>Escapulários de porta</span><span>Pingentes decorativos</span><span>Chaveiros personalizados</span><span>Caixas convite para padrinhos</span><span>Lembrancinhas de batizado</span>
+      <span>Imagens católicas</span><span>Escapulários de porta</span><span>Pingentes decorativos</span><span>Chaveiros personalizados</span><span>Caixas convite para padrinhos</span><span>Lembrancinhas de batizado</span>
+    </div>
+  </div>
+
+  <section class="sec s-wrap pecas" id="pecas">
+    <div class="sec-cabeca">
+      <div class="sec-cabeca__titulo">
+        <h2 class="aj-display-2" data-r>Peças do <em class="aj-em">ateliê</em></h2>
+      </div>
+      <p class="aj-corpo" data-r style="--i:1">Dedicação, perfeccionismo e amor em cada imagem. Cada peça é única e personalizada, feita sabendo da importância que vai ter na sua história. Encomende a sua ou pergunte pelas opções a pronta entrega.</p>
+    </div>
+    <div class="pecas__grade">
+      <a class="aj-peca veu" data-r style="--i:0" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/presepio-anjo.webp" width="900" height="1500" fetchpriority="high" alt="Presépio sob um arco de pedra, com anjo de asas douradas, Maria, José e o Menino Jesus" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Presépio do anjo</h3><span class="aj-dado">Arco de pedra e pedraria dourada</span></div>
+      </a>
+      <a class="aj-peca veu" data-r style="--i:1" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/cruz-sagrada-familia.webp" width="600" height="1000" alt="Cruz entalhada com a Sagrada Família em vermelho e verde cintilantes, moldura dourada e strass, segurada na mão" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Cruz da Sagrada Família</h3><span class="aj-dado">Glitter, strass e talha dourada</span></div>
+      </a>
+      <a class="aj-peca veu" data-r style="--i:2" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/aparecida-dourada.webp" width="380" height="633" alt="Nossa Senhora Aparecida toda dourada, manto com estampa de flores rosa e borda de pérolas" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Aparecida dourada</h3><span class="aj-dado">Manto florido e pérolas</span></div>
+      </a>
+      <a class="aj-peca veu" data-r style="--i:3" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/aparecida-brasil.webp" width="446" height="743" alt="Nossa Senhora Aparecida com coroa vermelha, manto azul bordado em dourado e bandeiras do Brasil" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Aparecida do Brasil</h3><span class="aj-dado">Manto azul com as bandeiras</span></div>
+      </a>
+      <a class="aj-peca veu" data-r style="--i:0" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/nossa-senhora-gracas.webp" width="420" height="700" alt="Nossa Senhora das Graças com manto azul perolado, filetes dourados e laço de ouro na cintura" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Nossa Senhora das Graças</h3><span class="aj-dado">Manto azul perolado</span></div>
+      </a>
+      <a class="aj-peca veu" data-r style="--i:1" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/aparecida-arabescos.webp" width="430" height="717" alt="Nossa Senhora Aparecida com manto azul-marinho coberto de arabescos dourados e coroa de ouro" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Aparecida, arabescos de ouro</h3><span class="aj-dado">Manto azul e talha dourada</span></div>
+      </a>
+      <a class="aj-peca veu" data-r style="--i:2" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/maria-perolas.webp" width="265" height="442" alt="Nossa Senhora Aparecida branca com coroa dourada e manto de pérolas brancas e douradas" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Aparecida de pérolas</h3><span class="aj-dado">Personalizada para o torcedor</span></div>
+      </a>
+      <a class="aj-peca veu" data-r style="--i:3" href="#encomendas">
+        <figure class="aj-nicho"><div class="aj-nicho__janela"><img src="img/aparecida-nas-maos.webp" width="400" height="667" alt="Nossa Senhora Aparecida com manto azul-turquesa pintado com flores douradas, nas mãos de Josiane" loading="lazy"></div></figure>
+        <div class="aj-peca__info"><h3 class="aj-peca__nome">Aparecida, manto bordado</h3><span class="aj-dado">Azul-turquesa com flores de ouro</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="oficio" id="oficio">
+    <div class="oficio__palco">
+      <div class="oficio__esq">
+        <div>
+          <h2 class="aj-display-2">Feita à mão,<br><em class="aj-em">uma a uma</em></h2>
+        </div>
+        <div class="oficio__num" id="num"><span class="is-ativo">I</span><span>II</span><span>III</span><span>IV</span><span>V</span></div>
+        <div class="oficio__trilha"><ol id="trilha"><li class="is-ativo">A escolha</li><li>A pintura</li><li>Os detalhes</li><li>A personalização</li><li>A entrega</li></ol></div>
+      </div>
+      <div class="oficio__dir">
+        <div class="oficio__barra" id="barra"></div>
+        <div class="oficio__foto">
+          <img id="oficio-img" src="img/presepio-detalhe.webp" width="1200" height="1462" alt="Detalhe do presépio pintado à mão: José com manto verde e cobre, Maria de manto azul-claro e o Menino na manjedoura" loading="lazy">
+        </div>
+        <div class="oficio__passos" id="passos">
+          <div class="oficio__passo is-ativo"><h3>A escolha</h3><p>Você escolhe a imagem e a técnica. Pode mandar um print de uma peça que viu aqui ou no Instagram.</p></div>
+          <div class="oficio__passo"><h3>A pintura</h3><p>Rosto, mãos e manto são pintados à mão. Nenhuma peça sai igual à outra.</p></div>
+          <div class="oficio__passo"><h3>Os detalhes</h3><p>Pérolas, strass, flores e dourado, aplicados um a um, com perfeccionismo.</p></div>
+          <div class="oficio__passo"><h3>A personalização</h3><p>As cores, um nome, o escudo do time do coração: a peça passa a contar a sua história.</p></div>
+          <div class="oficio__passo"><h3>A entrega</h3><p>Em Ipatinga, sem taxa de entrega. Para todo o Brasil, enviada com cuidado.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="citacao" id="citacao">
+    <div class="s-wrap">
+      <img class="citacao__simbolo" src="img/simbolo-marfim.svg" alt="">
+      <p class="citacao__frase" id="frase">Transformando amor<br> em <span class="ouro">arte</span> e <span class="ouro">fé.</span></p>
+      <div class="aj-filete aj-filete--curto"><span class="aj-filete__joia"></span></div>
+      <p class="citacao__assina">Josiane Aguilar</p>
+    </div>
+  </section>
+
+  <section class="sec s-wrap sobre" id="sobre">
+    <figure class="aj-nicho aj-nicho--sombra sobre__foto" data-r>
+      <div class="aj-nicho__janela"><img src="img/josiane.webp" width="480" height="750" style="aspect-ratio:480/750;object-position:50% 20%" alt="Josiane Aguilar segurando uma imagem de Nossa Senhora Aparecida de manto azul" loading="lazy"></div>
+    </figure>
+    <div class="sobre__texto">
+      <h2 class="aj-display-2" data-r>Professora e artesã<br><em class="aj-em">por inspiração</em></h2>
+      <div class="aj-filete aj-filete--curto" data-r style="--i:1"><span class="aj-filete__joia aj-filete__joia--esmeralda"></span></div>
+      <p class="aj-corpo" data-r style="--i:2">Sou Josiane Aguilar, responsável pela produção, divulgação e vendas de todas as peças do Ateliê. Sou professora e artesã por inspiração.</p>
+      <p class="aj-corpo" data-r style="--i:3">Personalizo com muito amor imagens e lembranças para momentos especiais da sua vida, sabendo da importância que cada peça terá na sua história.</p>
+      <div class="sobre__fatos aj-dado" data-r style="--i:4"><span><b>+1.200</b>peças produzidas</span><span><b>Ipatinga · MG</b>ateliê on-line, para todo o Brasil</span></div>
+      <p class="sobre__assina" data-r style="--i:5">Josiane Aguilar</p>
+    </div>
+  </section>
+
+  <section class="sec santinhos" id="oracoes">
+    <div class="s-wrap">
+      <div class="sec-cabeca">
+        <div class="sec-cabeca__titulo">
+          <h2 class="aj-display-2" data-r>Uma oração<br><em class="aj-em">para o seu dia</em></h2>
+        </div>
+        <p class="aj-corpo" data-r style="--i:1">As orações que acompanham as peças no Instagram do ateliê, em forma de santinho. Toque num deles para virar.</p>
+      </div>
+      <div class="santinhos__mesa" id="mesa" data-r>
+        <button class="aj-santinho" type="button" aria-pressed="false" style="--i:0">
+          <span class="aj-santinho__giro">
+            <span class="aj-santinho__frente"><span class="aj-santinho__janela"><img src="img/nossa-senhora-gracas.webp" width="420" height="700" alt="Nossa Senhora das Graças de manto azul perolado" loading="lazy"></span><span class="aj-santinho__nome">Nossa Senhora das Graças</span><span class="aj-santinho__dica">Toque para ler a oração</span></span>
+            <span class="aj-santinho__verso"><svg class="aj-santinho__cruz" viewBox="0 0 14 20" aria-hidden="true"><path d="M7 0v20M1.5 6h11" stroke="currentColor" stroke-width="1.4" fill="none"/></svg><span class="aj-santinho__oracao">Maria, Mãe das Graças, interceda por nós, cubra-nos com seu manto de proteção e conceda-nos as graças de que mais precisamos.</span><span class="aj-santinho__amem">Amém</span></span>
+          </span>
+        </button>
+        <button class="aj-santinho" type="button" aria-pressed="false" style="--i:1">
+          <span class="aj-santinho__giro">
+            <span class="aj-santinho__frente"><span class="aj-santinho__janela"><img src="img/aparecida-brasil.webp" width="420" height="700" alt="Nossa Senhora Aparecida de manto azul bordado em dourado" loading="lazy"></span><span class="aj-santinho__nome">Nossa Senhora Aparecida</span><span class="aj-santinho__dica">Toque para ler a oração</span></span>
+            <span class="aj-santinho__verso"><svg class="aj-santinho__cruz" viewBox="0 0 14 20" aria-hidden="true"><path d="M7 0v20M1.5 6h11" stroke="currentColor" stroke-width="1.4" fill="none"/></svg><span class="aj-santinho__oracao">Senhora Aparecida, cobre-me com teu manto de proteção, fortalece minha fé, cuida da minha família, ilumina meus caminhos e consola meu coração diante dos desafios. Dá-me paz, saúde, sabedoria e gratidão por todas as bênçãos da vida.</span><span class="aj-santinho__amem">Amém</span></span>
+          </span>
+        </button>
+        <button class="aj-santinho" type="button" aria-pressed="false" style="--i:2">
+          <span class="aj-santinho__giro">
+            <span class="aj-santinho__frente"><span class="aj-santinho__janela"><img src="img/aparecida-arabescos.webp" width="420" height="700" alt="Nossa Senhora Aparecida com arabescos de ouro" loading="lazy"></span><span class="aj-santinho__nome">Oração do dia</span><span class="aj-santinho__dica">Toque para ler a oração</span></span>
+            <span class="aj-santinho__verso"><svg class="aj-santinho__cruz" viewBox="0 0 14 20" aria-hidden="true"><path d="M7 0v20M1.5 6h11" stroke="currentColor" stroke-width="1.4" fill="none"/></svg><span class="aj-santinho__oracao">Senhor Deus, abençoa meu dia, guia meus passos e fortalece minha fé. Nossa Senhora, cobre-me com teu manto sagrado e interceda por mim.</span><span class="aj-santinho__amem">Amém</span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec s-wrap insta">
+    <div class="sec-cabeca">
+      <div class="sec-cabeca__titulo">
+        <h2 class="aj-display-2" data-r>Do ateliê, <em class="aj-em">todos os dias</em></h2>
+      </div>
+      <p class="aj-corpo" data-r style="--i:1">Orações do dia, datas da Igreja e as peças saindo da bancada. <a class="aj-btn aj-btn--link" href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener">Seguir @ateliejosianeaguilar <span class="aj-btn__seta">→</span></a></p>
+    </div>
+    <div class="insta__grade">
+      <a href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener" data-r style="--i:0"><img src="img/post-advento.webp" width="480" height="630" alt="Post do 1º Domingo do Advento com o presépio do anjo" loading="lazy"></a>
+      <a href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener" data-r style="--i:1"><img src="img/post-gracas.webp" width="480" height="630" alt="Post do Dia de Nossa Senhora das Graças, 27 de novembro" loading="lazy"></a>
+      <a href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener" data-r style="--i:2"><img src="img/post-oracao.webp" width="480" height="630" alt="Post Oração do Dia com Nossa Senhora Aparecida" loading="lazy"></a>
+      <a href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener" data-r style="--i:3"><img src="img/post-paixao.webp" width="480" height="630" alt="Post Fé, Devoção e Paixão com três imagens de Aparecida personalizadas" loading="lazy"></a>
+      <a href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener" data-r style="--i:4"><img src="img/post-sagrada-familia.webp" width="480" height="630" alt="Post da cruz da Sagrada Família" loading="lazy"></a>
+      <a href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener" data-r style="--i:5"><img src="img/post-aparecida.webp" width="480" height="630" alt="Post Nossa Senhora Aparecida, Padroeira do Brasil" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="sec encomendas" id="encomendas">
+    <div class="s-wrap">
+      <div class="sec-cabeca">
+        <div class="sec-cabeca__titulo">
+          <h2 class="aj-display-2" data-r>Uma peça feita<br><em class="aj-em">para a sua história</em></h2>
+        </div>
+        <p class="aj-corpo" data-r style="--i:1">O ateliê é exclusivamente on-line. Atendo de Ipatinga (MG) para todo o Brasil, pelo WhatsApp ou pelo direct do Instagram.</p>
+      </div>
+      <ul class="encomendas__opcoes" data-r style="--i:2" aria-label="O que o ateliê faz">
+        <li>Imagens católicas</li><li>Escapulários de porta</li><li>Pingentes decorativos</li><li>Chaveiros personalizados</li><li>Caixas convite para padrinhos</li><li>Lembrancinhas de batizado</li>
+      </ul>
+      <div class="encomendas__grade">
+        <div class="encomendas__passo" data-r style="--i:0"><span class="aj-rotulo">Orçamento</span><b>Mande um print e a técnica que deseja</b><p class="aj-corpo-pequeno">O valor varia conforme o tamanho, a técnica e os materiais.</p></div>
+        <div class="encomendas__passo" data-r style="--i:1"><span class="aj-rotulo">Encomenda</span><b>Sinal de 50% para começar</b><p class="aj-corpo-pequeno">O restante é pago quando a peça fica pronta, antes da entrega.</p></div>
+        <div class="encomendas__passo" data-r style="--i:2"><span class="aj-rotulo">Prazo e entrega</span><b>Combinado entre nós</b><p class="aj-corpo-pequeno">Cada peça é única e feita à mão. Em Ipatinga, sem taxa de entrega; para o resto do Brasil, o frete fica por conta de quem compra.</p></div>
+      </div>
+      <div class="encomendas__cta" data-r style="--i:3">
+        <a class="aj-btn" href="https://wa.me/5531988185837?text=Ol%C3%A1%2C%20Josiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+        <a class="aj-btn aj-btn--link" href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener">ou pelo direct <span class="aj-btn__seta">→</span></a>
+      </div>
+      <p class="encomendas__pagto aj-dado" data-r style="--i:4">Pagamento à vista, Pix ou transferência bancária. Cartão de débito e crédito: consulte as taxas.</p>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="s-wrap">
+      <div class="rodape__grade">
+        <a class="aj-logo aj-logo--vertical aj-logo--sobre-escuro" href="#topo" style="align-items:flex-start;text-align:left">
+          <img class="aj-logo__simbolo" src="img/simbolo-ouro.svg" alt="" style="width:56px">
+          <span class="aj-logo__nome" style="align-items:flex-start"><span class="aj-logo__atelie">Ateliê</span><span class="aj-logo__assinatura">Josiane Aguilar</span><span class="aj-logo__lema">Fé · Amor · Arte</span></span>
+        </a>
+        <div><h4>Navegue</h4><a href="#pecas">Peças</a><br><a href="#oficio">Ofício</a><br><a href="#sobre">Sobre</a><br><a href="#oracoes">Orações</a><br><a href="#encomendas">Encomendas</a></div>
+        <div><h4>Fale com o ateliê</h4><a href="https://wa.me/5531988185837?text=Ol%C3%A1%2C%20Josiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp (31) 98818-5837</a><br><a href="https://www.instagram.com/ateliejosianeaguilar/" target="_blank" rel="noopener">Instagram @ateliejosianeaguilar</a><br><span class="rodape__local">Ipatinga · MG, para todo o Brasil</span></div>
+      </div>
+      <div class="rodape__fim"><span>© <span id="ano">2026</span> Ateliê Josiane Aguilar</span><span>Arte sacra com fé e amor</span></div>
+    </div>
+    <p class="rodape__marca" aria-hidden="true">Josiane Aguilar</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var site = document.getElementById('site');
+  // No site publicado a página rola pela janela; dentro do design system, pelo quadro #site
+  var janela = site.hasAttribute('data-janela');
+  var trava = janela ? document.documentElement : site;
+  function rolado() { return janela ? window.scrollY : site.scrollTop; }
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cab = document.getElementById('cab');
+  var revelar = [].slice.call(site.querySelectorAll('[data-r]'));
+  var nicho = document.getElementById('hero-nicho');
+  var raios = document.getElementById('raios');
+  var faixa = document.getElementById('faixa');
+  var oficio = document.getElementById('oficio');
+  var nums = [].slice.call(document.querySelectorAll('#num span'));
+  var trilha = [].slice.call(document.querySelectorAll('#trilha li'));
+  var passos = [].slice.call(document.querySelectorAll('#passos .oficio__passo'));
+  var barra = document.getElementById('barra');
+  var oficioImg = document.getElementById('oficio-img');
+  var citacao = document.getElementById('citacao');
+  var frase = document.getElementById('frase');
+  var trilhaOl = document.getElementById('trilha');
+  var mesa = document.getElementById('mesa');
+  var tiles = [].slice.call(site.querySelectorAll('.insta__grade a'));
+  var prof = [.06, -.035, .045, -.05, .035, -.06];
+
+  // Resplendor: raios desenhados em volta da imagem do hero
+  var g = document.getElementById('raios-g'), d = '';
+  for (var i = 0; i < 72; i++) {
+    var a = i * Math.PI * 2 / 72, r1 = 52 + (i % 2 ? 6 : 0), r2 = i % 2 ? 78 : 96;
+    d += 'M' + (Math.cos(a) * r1).toFixed(2) + ' ' + (Math.sin(a) * r1).toFixed(2) + 'L' + (Math.cos(a) * r2).toFixed(2) + ' ' + (Math.sin(a) * r2).toFixed(2);
+  }
+  g.innerHTML = '<path d="' + d + '"/><circle r="50" stroke-dasharray="1 3"/>';
+
+  // Frase da citação: uma palavra por vez
+  (function separar(el) {
+    [].slice.call(el.childNodes).forEach(function (n) {
+      if (n.nodeType === 3) {
+        var frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function (p) {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+          var s = document.createElement('span'); s.textContent = p; s.className = 'w'; frag.appendChild(s);
+        });
+        n.parentNode.replaceChild(frag, n);
+      } else if (n.nodeType === 1 && !n.classList.contains('w')) { n.classList.add('w'); }
+    });
+  })(frase);
+  var palavras = [].slice.call(frase.querySelectorAll('.w'));
+
+  function topoRel(el) { return el.getBoundingClientRect().top - (janela ? 0 : site.getBoundingClientRect().top); }
+  function lim(v, a, b) { return Math.max(a, Math.min(b, v)); }
+
+  var ativo = -1, agendado = false;
+  function quadro() {
+    agendado = false;
+    var st = rolado(), vh = janela ? window.innerHeight : site.clientHeight;
+    cab.classList.toggle('is-solida', st > 30);
+
+    revelar.forEach(function (el) {
+      if (!el.classList.contains('is-in') && topoRel(el) < vh * 0.9) el.classList.add('is-in');
+    });
+    if (reduz) { palavras.forEach(function (w) { w.style.opacity = 1; }); return; }
+
+    // Hero: a imagem sobe mais devagar que a página; o resplendor gira
+    if (st < vh * 1.2) {
+      nicho.style.transform = 'translate3d(0,' + (st * 0.18).toFixed(1) + 'px,0)';
+      raios.style.transform = 'rotate(' + (st * 0.04).toFixed(2) + 'deg)';
+    }
+    // Faixa de nomes desliza com o rolar
+    faixa.style.transform = 'translate3d(' + (-(st * 0.35) % (faixa.scrollWidth / 2)).toFixed(1) + 'px,0,0)';
+
+    // Ofício: palco preso, etapas avançam com o rolar
+    var t = topoRel(oficio), total = oficio.offsetHeight - vh;
+    var p = lim(-t / total, 0, 1);
+    var idx = Math.min(4, Math.floor(p * 5));
+    barra.style.transform = 'scaleY(' + p.toFixed(3) + ')';
+    trilhaOl.style.setProperty('--p', p.toFixed(3));
+    oficioImg.style.transform = 'scale(' + (1.25 - p * 0.25).toFixed(3) + ') translateY(' + ((0.5 - p) * 30).toFixed(1) + 'px)';
+    if (idx !== ativo) {
+      ativo = idx;
+      [nums, trilha, passos].forEach(function (lista) { lista.forEach(function (el, k) { el.classList.toggle('is-ativo', k === idx); }); });
+    }
+
+    // Santinhos: depois do leque abrir, o hover volta a ser imediato
+    if (mesa.classList.contains('is-in') && !mesa.dataset.solto) { mesa.dataset.solto = '1'; setTimeout(function () { mesa.classList.add('is-solto'); }, 2100); }
+
+    // Instagram: cada post numa profundidade (no máximo 16px)
+    if (window.innerWidth > 900) tiles.forEach(function (a, k) {
+      var c = topoRel(a) + a.offsetHeight / 2 - vh / 2;
+      if (Math.abs(c) < vh) a.style.translate = '0 ' + lim(-c * prof[k], -16, 16).toFixed(1) + 'px';
+    });
+
+    // Citação: as palavras acendem conforme a seção atravessa a tela
+    var ct = topoRel(citacao);
+    var q = lim((vh * 0.85 - ct) / (vh * 0.75), 0, 1);
+    var n = palavras.length;
+    palavras.forEach(function (w, k) { w.style.opacity = lim(q * (n + 1) - k, 0.14, 1).toFixed(2); });
+  }
+  function agendar() { if (!agendado) { agendado = true; requestAnimationFrame(quadro); } }
+  (janela ? window : site).addEventListener('scroll', agendar, { passive: true });
+  window.addEventListener('resize', agendar);
+
+  // Links internos rolam dentro do site; santinhos viram
+  site.addEventListener('click', function (e) {
+    var sant = e.target.closest('.aj-santinho');
+    if (sant) { sant.setAttribute('aria-pressed', sant.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); return; }
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var alvo = a.getAttribute('href') === '#' ? null : site.querySelector(a.getAttribute('href'));
+    e.preventDefault();
+    if (alvo) {
+      if (!alvo.hasAttribute('tabindex')) alvo.setAttribute('tabindex', '-1');
+      alvo.focus({ preventScroll: true });
+      (janela ? window : site).scrollTo({ top: Math.max(0, topoRel(alvo) + rolado() - 60), behavior: reduz ? 'auto' : 'smooth' });
+      if (janela && history.replaceState) history.replaceState(null, '', a.getAttribute('href'));
+    }
+  });
+
+  // Reflexo perolado: segue o ponteiro dentro de cada nicho
+  site.addEventListener('pointermove', function (e) {
+    var j = e.target.closest && e.target.closest('.aj-peca .aj-nicho__janela');
+    if (!j) return;
+    var r = j.getBoundingClientRect();
+    j.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+    j.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+  });
+
+  // Abertura "véu e luz": só na primeira visita da sessão; clique ou tecla pulam
+  var intro = document.getElementById('intro');
+  function abrir() { site.classList.add('is-pronto'); quadro(); }
+  var jaViu = false;
+  try { jaViu = sessionStorage.getItem('aj-intro') === '1'; sessionStorage.setItem('aj-intro', '1'); } catch (err) {}
+  if (reduz || jaViu) {
+    requestAnimationFrame(abrir);
+  } else {
+    intro.hidden = false;
+    trava.style.overflow = 'hidden';
+    var fim = false, t1, t2;
+    var sair = function () {
+      if (fim) return; fim = true; clearTimeout(t1);
+      intro.classList.add('is-saindo');
+      setTimeout(abrir, 250);
+      t2 = setTimeout(function () { intro.hidden = true; trava.style.overflow = ''; }, 1000);
+      window.removeEventListener('keydown', sair);
+    };
+    requestAnimationFrame(function () { requestAnimationFrame(function () { intro.classList.add('is-ativa'); }); });
+    t1 = setTimeout(sair, 1900);
+    intro.addEventListener('click', sair);
+    window.addEventListener('keydown', sair);
+  }
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(agendar);
+})();
+</script>
+
+</body>
+</html>

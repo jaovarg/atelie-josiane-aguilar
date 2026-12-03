@@ -1,0 +1,263 @@
+/* Ateliê Josiane Aguilar — generated from tokens.json */
+:root, [data-theme="marfim"] {
+  --fundo: #faf3eb;
+  --fundo-elevado: #f1e6d8;
+  --fundo-profundo: #3d0f1c;
+  --tinta: #432b30;
+  --tinta-suave: #6e5458;
+  --vinho: #8b1735;
+  --vinho-profundo: #6a1028;
+  --sobre-vinho: #faf3eb;
+  --vinho-texto: #8b1735;
+  --ouro: #c19b59;
+  --ouro-texto: #7e5f22;
+  --ouro-claro: #dcc28a;
+  --sobre-ouro: #432b30;
+  --marfim-fixo: #faf3eb;
+  --azul-manto: #22396b;
+  --esmeralda: #1f5c4a;
+  --rosa-devocao: #d5a09b;
+  --encarnacao: #f0dcd6;
+  --filete: #e0cdb8;
+  --foco: #7e5f22;
+  --sombra-veludo: 0 28px 56px -28px rgba(61, 15, 28, 0.38);
+}
+[data-theme="capela"] {
+  --fundo: #1c0e12;
+  --fundo-elevado: #2b161b;
+  --fundo-profundo: #12080a;
+  --tinta: #f3e9d8;
+  --tinta-suave: #c2aa98;
+  --vinho: #a8324e;
+  --vinho-profundo: #8b1735;
+  --sobre-vinho: #faf3eb;
+  --vinho-texto: #e08a9e;
+  --ouro: #d1ad6b;
+  --ouro-texto: #dcc28a;
+  --ouro-claro: #e8d3a2;
+  --sobre-ouro: #1c0e12;
+  --marfim-fixo: #faf3eb;
+  --azul-manto: #8fa6d6;
+  --esmeralda: #7fbfa6;
+  --rosa-devocao: #d5a09b;
+  --encarnacao: #3d2328;
+  --filete: #4d2f33;
+  --foco: #e8d3a2;
+  --sombra-veludo: 0 28px 56px -24px rgba(0, 0, 0, 0.7);
+}
+:root {
+  --espaco-1: 4px;
+  --espaco-2: 8px;
+  --espaco-3: 12px;
+  --espaco-4: 16px;
+  --espaco-5: 24px;
+  --espaco-6: 32px;
+  --espaco-7: 48px;
+  --espaco-8: 64px;
+  --espaco-9: 96px;
+  --espaco-10: 144px;
+  --raio-0: 0;
+  --raio-1: 2px;
+  --raio-arco: 999px;
+  --raio-circulo: 50%;
+  --linha-fina: 1px;
+  --linha-ouro: 1.5px;
+  --font-display: "Cormorant Garamond", "Cormorant", Garamond, Georgia, serif;
+  --font-texto: "EB Garamond", Garamond, Georgia, serif;
+  --font-rotulo: Jost, "Futura", "Century Gothic", system-ui, sans-serif;
+  --font-assinatura: "Pinyon Script", "Snell Roundhand", cursive;
+}
+
+/* Ateliê Josiane Aguilar — componentes. Todas as cores, medidas e raios vêm de tokens.css. */
+.aj, .aj * { box-sizing: border-box; }
+.aj {
+  font-family: var(--font-texto);
+  color: var(--tinta);
+  background: var(--fundo);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.aj img { display: block; max-width: 100%; }
+.aj :focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+
+/* ---------- Tipografia utilitária ---------- */
+.aj-rotulo {
+  font-family: var(--font-rotulo);
+  font-size: 12px; line-height: 16px; font-weight: 500;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--ouro-texto);
+}
+.aj-display-1 { font-family: var(--font-display); font-size: 104px; line-height: .95; font-weight: 500; letter-spacing: -0.01em; margin: 0; }
+.aj-display-2 { font-family: var(--font-display); font-size: 64px; line-height: 1; font-weight: 500; letter-spacing: -0.005em; margin: 0; }
+.aj-titulo { font-family: var(--font-display); font-size: 40px; line-height: 1.1; font-weight: 500; margin: 0; }
+.aj-subtitulo { font-family: var(--font-display); font-size: 26px; line-height: 1.3; font-style: italic; font-weight: 400; color: var(--tinta-suave); margin: 0; }
+.aj-corpo { font-size: 19px; line-height: 1.6; margin: 0; max-width: 36em; }
+.aj-corpo-pequeno { font-size: 16px; line-height: 1.55; margin: 0; color: var(--tinta-suave); }
+.aj-oracao-texto { font-size: 22px; line-height: 1.55; font-style: italic; }
+.aj-dado { font-family: var(--font-rotulo); font-size: 14px; line-height: 20px; letter-spacing: .02em; color: var(--tinta-suave); }
+.aj-assinatura { font-family: var(--font-assinatura); font-size: 48px; line-height: 1.1; font-weight: 400; }
+.aj-em { font-style: italic; color: var(--vinho-texto); }
+
+/* ---------- Logotipo ---------- */
+.aj-logo { display: inline-flex; align-items: center; gap: var(--espaco-4); color: var(--tinta); text-decoration: none; }
+.aj-logo__simbolo { width: 44px; height: auto; flex: none; }
+.aj-logo__nome { display: flex; flex-direction: column; line-height: 1; }
+.aj-logo__atelie { font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .42em; text-transform: uppercase; color: var(--ouro-texto); padding-left: .2em; }
+.aj-logo__assinatura { font-family: var(--font-assinatura); font-size: 34px; line-height: 1.05; color: var(--vinho-texto); white-space: nowrap; }
+.aj-logo--vertical { flex-direction: column; text-align: center; gap: var(--espaco-3); }
+.aj-logo--vertical .aj-logo__simbolo { width: 72px; }
+.aj-logo--vertical .aj-logo__nome { align-items: center; }
+.aj-logo--vertical .aj-logo__assinatura { font-size: 52px; }
+.aj-logo--vertical .aj-logo__lema { font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .32em; text-transform: uppercase; color: var(--tinta-suave); margin-top: var(--espaco-3); }
+.aj-logo--sobre-escuro { color: var(--marfim-fixo); }
+.aj-logo--sobre-escuro .aj-logo__atelie { color: var(--ouro-claro); }
+.aj-logo--sobre-escuro .aj-logo__assinatura { color: var(--marfim-fixo); }
+.aj-logo--sobre-escuro .aj-logo__lema { color: var(--ouro-claro); }
+
+
+/* ---------- Ornamentos ---------- */
+.aj-filete { display: flex; align-items: center; gap: var(--espaco-3); color: var(--ouro); width: 100%; }
+.aj-filete::before, .aj-filete::after { content: ""; flex: 1; height: var(--linha-fina); background: currentColor; opacity: .8; }
+.aj-filete__joia { width: 7px; height: 7px; transform: rotate(45deg); background: currentColor; flex: none; }
+.aj-filete__joia--esmeralda { background: var(--esmeralda); outline: 1px solid var(--ouro); outline-offset: 2px; }
+.aj-filete--curto { width: 160px; }
+.aj-filete--curto.aj-filete--centro { margin-inline: auto; }
+
+/* ---------- Botões ---------- */
+.aj-btn {
+  --_bg: var(--vinho); --_fg: var(--sobre-vinho); --_bd: var(--vinho);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--espaco-3);
+  min-height: 48px; padding: var(--espaco-4) var(--espaco-6);
+  font-family: var(--font-rotulo); font-size: 13px; line-height: 16px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--_fg); background: var(--_bg); border: var(--linha-fina) solid var(--_bd); border-radius: var(--raio-0);
+  text-decoration: none; cursor: pointer; position: relative; overflow: hidden;
+  transition: background-color .35s ease, color .35s ease, border-color .35s ease;
+}
+.aj-btn::after { /* brilho de folha de ouro que atravessa no hover */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 240, 200, .35) 50%, transparent 65%);
+  transform: translateX(-120%); transition: transform .8s cubic-bezier(.2, .7, .2, 1);
+}
+.aj-btn:hover::after { transform: translateX(120%); }
+.aj-btn:hover { --_bg: var(--vinho-profundo); --_bd: var(--vinho-profundo); }
+.aj-btn--ouro { --_bg: var(--ouro); --_fg: var(--sobre-ouro); --_bd: var(--ouro); }
+.aj-btn--ouro:hover { --_bg: var(--ouro-claro); --_bd: var(--ouro-claro); }
+.aj-btn--contorno { --_bg: transparent; --_fg: var(--tinta); --_bd: var(--tinta); }
+.aj-btn--contorno:hover { --_bg: var(--tinta); --_fg: var(--fundo); --_bd: var(--tinta); }
+.aj-btn--link { --_bg: transparent; --_bd: transparent; --_fg: var(--ouro-texto); padding-inline: 0; min-height: 0; }
+.aj-btn--link::after { display: none; }
+.aj-btn--link:hover { --_bg: transparent; --_bd: transparent; --_fg: var(--vinho-texto); }
+.aj-btn--link .aj-btn__seta { transition: transform .35s ease; }
+.aj-btn--link:hover .aj-btn__seta { transform: translateX(4px); }
+.aj-btn[disabled], .aj-btn[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+
+/* ---------- Recorte de fotografia (mostra só um trecho de uma imagem maior) ---------- */
+.aj-recorte { position: relative; overflow: hidden; aspect-ratio: var(--w) / var(--h); background: var(--fundo-elevado); }
+.aj-recorte > img {
+  position: absolute; max-width: none;
+  width: calc(var(--W) / var(--w) * 100%);
+  left: calc(var(--x) / var(--w) * -100%);
+  top: calc(var(--y) / var(--h) * -100%);
+}
+
+/* ---------- Nicho (moldura em arco) ---------- */
+.aj-nicho { position: relative; margin: 0; }
+.aj-nicho__janela {
+  position: relative; overflow: hidden;
+  border-radius: var(--raio-arco) var(--raio-arco) 0 0;
+  background: var(--fundo-elevado);
+}
+.aj-nicho__janela > img { width: 100%; height: 100%; object-fit: cover; }
+.aj-nicho::after { /* filete dourado por dentro do arco */
+  content: ""; position: absolute; inset: 8px 8px 0 8px; pointer-events: none;
+  border: var(--linha-ouro) solid var(--ouro); border-bottom: 0;
+  border-radius: var(--raio-arco) var(--raio-arco) 0 0; opacity: .9;
+}
+.aj-nicho--sombra .aj-nicho__janela { box-shadow: var(--sombra-veludo); }
+.aj-nicho__base { height: 10px; background: var(--ouro); margin-top: 0; }
+.aj-nicho__base + .aj-nicho__base { height: 6px; background: var(--vinho); margin-inline: -6px; }
+
+/* ---------- Cartão de peça ---------- */
+.aj-peca { display: flex; flex-direction: column; gap: var(--espaco-4); text-decoration: none; color: inherit; }
+.aj-peca__info { display: flex; flex-direction: column; gap: var(--espaco-1); padding-top: var(--espaco-2); }
+.aj-peca__nome { font-family: var(--font-display); font-size: 26px; line-height: 1.15; font-weight: 500; margin: 0; color: var(--tinta); transition: color .3s ease; }
+.aj-peca:hover .aj-peca__nome { color: var(--vinho-texto); }
+.aj-peca__estado { display: inline-flex; align-items: center; gap: var(--espaco-2); font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-suave); }
+.aj-peca__estado::before { content: ""; width: 6px; height: 6px; border-radius: var(--raio-circulo); background: var(--ouro); }
+.aj-peca__estado--pronta::before { background: var(--esmeralda); }
+.aj-peca .aj-nicho__janela > img, .aj-peca .aj-recorte > img { transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+.aj-peca:hover .aj-nicho__janela > img, .aj-peca:hover .aj-recorte > img { transform: scale(1.04); }
+
+/* ---------- Selo / tag ---------- */
+.aj-tag { display: inline-flex; align-items: center; gap: var(--espaco-2); padding: var(--espaco-1) var(--espaco-3); border-radius: var(--raio-1); background: var(--encarnacao); color: var(--tinta); font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
+
+/* ---------- Cartão de oração (post 4:5) ---------- */
+.aj-oracao {
+  position: relative; width: 432px; aspect-ratio: 4 / 5; padding: 44px 40px 36px;
+  background: var(--fundo); color: var(--tinta); text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: var(--espaco-4);
+  border: var(--linha-fina) solid var(--filete);
+}
+.aj-oracao::before { content: ""; position: absolute; inset: 12px; border: var(--linha-fina) solid var(--ouro); opacity: .7; pointer-events: none; }
+.aj-oracao__titulo { font-family: var(--font-display); font-size: 44px; line-height: 1; font-weight: 500; color: var(--vinho-texto); margin: 0; }
+.aj-oracao__titulo em { font-style: italic; font-weight: 400; }
+.aj-oracao__texto { font-family: var(--font-texto); font-size: 19px; line-height: 1.55; font-style: italic; margin: 0; flex: 1; display: flex; align-items: center; }
+.aj-oracao__amem { font-family: var(--font-assinatura); font-size: 40px; line-height: 1; color: var(--vinho-texto); }
+.aj-oracao__assina { font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .32em; text-transform: uppercase; color: var(--ouro-texto); }
+.aj-oracao--vinho { background: var(--fundo-profundo); color: var(--marfim-fixo); border-color: transparent; }
+.aj-oracao--vinho .aj-oracao__titulo, .aj-oracao--vinho .aj-oracao__amem { color: var(--ouro-claro); }
+.aj-oracao--vinho .aj-oracao__assina { color: var(--ouro-claro); }
+
+/* ---------- Cabeçalho ---------- */
+.aj-cabecalho {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--espaco-6);
+  padding: var(--espaco-4) var(--espaco-8); background: color-mix(in srgb, var(--fundo) 88%, transparent);
+  border-bottom: var(--linha-fina) solid var(--filete); backdrop-filter: blur(10px);
+}
+.aj-cabecalho__nav { display: flex; gap: var(--espaco-6); }
+.aj-cabecalho__nav a { font-family: var(--font-rotulo); font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--tinta); text-decoration: none; position: relative; padding-block: var(--espaco-2); }
+.aj-cabecalho__nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--linha-fina); background: var(--ouro); transform: scaleX(0); transform-origin: left; transition: transform .45s cubic-bezier(.2, .7, .2, 1); }
+.aj-cabecalho__nav a:hover::after, .aj-cabecalho__nav a[aria-current="page"]::after { transform: scaleX(1); }
+.aj-cabecalho .aj-btn { min-height: 40px; padding: var(--espaco-3) var(--espaco-5); }
+
+/* ---------- Faixa de palavras ---------- */
+.aj-faixa { overflow: hidden; border-block: var(--linha-fina) solid var(--filete); padding-block: var(--espaco-5); background: var(--fundo); }
+.aj-faixa__trilho { display: flex; gap: var(--espaco-7); white-space: nowrap; width: max-content; font-family: var(--font-display); font-size: 40px; line-height: 1; font-style: italic; color: var(--tinta); }
+.aj-faixa__trilho span { display: inline-flex; align-items: center; gap: var(--espaco-7); }
+.aj-faixa__trilho span::after { content: ""; width: 9px; height: 9px; background: var(--ouro); transform: rotate(45deg); }
+
+/* ---------- Santinho (cartão de oração que vira) ---------- */
+.aj-santinho {
+  --rot: 0deg; position: relative; display: block; width: 260px; padding: 0; margin: 0;
+  border: 0; background: none; color: inherit; font: inherit; text-align: center; cursor: pointer;
+  perspective: 1400px; rotate: var(--rot); translate: 0 0;
+  transition: rotate 1.2s cubic-bezier(.16, 1, .3, 1), translate .6s cubic-bezier(.16, 1, .3, 1);
+}
+.aj-santinho:hover { translate: 0 -8px; }
+.aj-santinho__giro { display: grid; transform-style: preserve-3d; transition: transform 1.1s cubic-bezier(.22, 1, .36, 1); }
+.aj-santinho[aria-pressed="true"] .aj-santinho__giro { transform: rotateY(180deg); }
+.aj-santinho__frente, .aj-santinho__verso {
+  grid-area: 1 / 1; aspect-ratio: 5 / 8; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  display: flex; flex-direction: column; align-items: center; gap: var(--espaco-3);
+  padding: var(--espaco-4); box-shadow: var(--sombra-veludo); position: relative;
+}
+.aj-santinho__frente::before, .aj-santinho__verso::before { /* moldura dourada por dentro */
+  content: ""; position: absolute; inset: 7px; border: var(--linha-fina) solid var(--ouro); pointer-events: none;
+}
+.aj-santinho__frente { background: var(--fundo); }
+.aj-santinho__janela { width: 100%; flex: 1; min-height: 0; overflow: hidden; border-radius: var(--raio-arco) var(--raio-arco) 0 0; background: var(--fundo-elevado); }
+.aj-santinho__janela img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; }
+.aj-santinho__nome { font-family: var(--font-display); font-size: 21px; line-height: 1.15; font-weight: 500; color: var(--tinta); }
+.aj-santinho__dica { font-family: var(--font-rotulo); font-size: 11px; letter-spacing: .26em; text-transform: uppercase; color: var(--ouro-texto); padding-bottom: var(--espaco-1); }
+.aj-santinho__verso {
+  transform: rotateY(180deg); justify-content: center; gap: var(--espaco-4); padding: var(--espaco-7) var(--espaco-6);
+  background: var(--fundo-profundo); color: var(--marfim-fixo);
+}
+.aj-santinho__verso::before { border-color: color-mix(in srgb, var(--ouro-claro) 55%, transparent); }
+.aj-santinho__cruz { width: 14px; height: 20px; color: var(--ouro-claro); }
+.aj-santinho__oracao { font-family: var(--font-texto); font-style: italic; font-size: 17px; line-height: 1.5; text-wrap: balance; }
+.aj-santinho__amem { font-family: var(--font-assinatura); font-size: 36px; line-height: 1; color: var(--ouro-claro); }
+
+@media (prefers-reduced-motion: reduce) {
+  .aj *, .aj *::before, .aj *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

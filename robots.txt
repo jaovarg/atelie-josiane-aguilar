@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaovarg.github.io/atelie-josiane-aguilar/sitemap.xml

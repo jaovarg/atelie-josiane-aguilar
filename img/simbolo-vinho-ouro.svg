@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" width="120" height="160" role="img" aria-label="Ateliê Josiane Aguilar">
+<g fill="none" stroke="#9a7430" stroke-linecap="round">
+<path d="M14 156V62a46 46 0 0 1 92 0v94" stroke-width="2.4"/>
+<path d="M20 156V62a40 40 0 0 1 80 0v94" stroke-width="0.9"/>
+<path d="M43.37 56.47L33.59 54.39M44.47 53.09L35.33 49.02M46.25 50.01L38.16 44.13M48.62 47.37L41.93 39.94M51.5 45.28L46.5 36.62M68.5 45.28L73.5 36.62M71.38 47.37L78.07 39.94M73.75 50.01L81.84 44.13M75.53 53.09L84.67 49.02M76.63 56.47L86.41 54.39" stroke-width="1.1"/>
+<path d="M60 23.5V31.5M57 26.5H63" stroke-width="1.6"/>
+</g>
+<path d="M51 47L49.5 36.5L55 41.5L60 33L65 41.5L70.5 36.5L69 47Z" fill="#9a7430"/>
+<path d="M60 47C53.5 47 50.5 52 49.5 58L36.5 136Q60 144 83.5 136L70.5 58C69.5 52 66.5 47 60 47Z" fill="#8b1735"/>
+<path d="M60 89V133" stroke="#9a7430" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M60 52.6a4.3 5.4 0 1 0 0.01 0Z" fill="#f6e8dc"/>
+<path d="M60 69.5L62.6 77.5L60 86L57.4 77.5Z" fill="#f6e8dc"/>
+<path d="M41 140h38a1.5 1.5 0 0 1 1.5 1.5v6h-41v-6a1.5 1.5 0 0 1 1.5-1.5Z" fill="#9a7430"/>
+<path d="M35 148h50v6H35Z" fill="#8b1735"/>
+</svg>
