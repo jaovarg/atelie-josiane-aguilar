@@ -233,7 +233,7 @@
   perspective: 1400px; rotate: var(--rot); translate: 0 0;
   transition: rotate 1.2s cubic-bezier(.16, 1, .3, 1), translate .6s cubic-bezier(.16, 1, .3, 1);
 }
-.aj-santinho:hover { translate: 0 -8px; }
+@media (hover: hover) { .aj-santinho:hover { translate: 0 -8px; } }
 .aj-santinho__giro { display: grid; transform-style: preserve-3d; transition: transform 1.1s cubic-bezier(.22, 1, .36, 1); }
 .aj-santinho[aria-pressed="true"] .aj-santinho__giro { transform: rotateY(180deg); }
 .aj-santinho__frente, .aj-santinho__verso {

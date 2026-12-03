@@ -213,7 +213,9 @@
   .oficio__palco { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .oficio__esq { padding: calc(var(--espaco-6) + 64px) var(--espaco-5) var(--espaco-6); border-right: 0; flex-direction: row; align-items: end; }
   .oficio__trilha { display: none; }
-  .oficio__num { font-size: 120px; height: 100px; }
+  .hero { overflow: hidden; }
+  .oficio__num { font-size: 88px; height: 72px; width: 120px; flex: none; }
+  .oficio__num span { left: auto; right: 0; }
   .oficio__passos { left: var(--espaco-5); right: var(--espaco-5); bottom: var(--espaco-6); }
   .oficio__passo h3 { font-size: 34px; }
   .citacao__frase { font-size: 52px; }
@@ -226,6 +228,9 @@
   .rodape__grade { grid-template-columns: 1fr; }
   .intro__nome { font-size: 52px; }
 }
+/* Celular: o palco do ofício cabe na área visível mesmo com a barra do navegador aberta */
+.aj-site[data-janela] .oficio { height: 420svh; }
+.aj-site[data-janela] .oficio__palco { height: 100svh; }
 @media (prefers-reduced-motion: reduce) {
   [data-r], .hero__titulo .linha > span, .veu .aj-nicho__janela, .veu .aj-nicho__janela img { transition: none !important; opacity: 1 !important; transform: none !important; clip-path: none !important; }
   .citacao__frase span { opacity: 1 !important; }
@@ -549,7 +554,7 @@
 
     // Hero: a imagem sobe mais devagar que a página; o resplendor gira
     if (st < vh * 1.2) {
-      nicho.style.transform = 'translate3d(0,' + (st * 0.18).toFixed(1) + 'px,0)';
+      if (window.innerWidth > 900) nicho.style.transform = 'translate3d(0,' + (st * 0.18).toFixed(1) + 'px,0)';
       raios.style.transform = 'rotate(' + (st * 0.04).toFixed(2) + 'deg)';
     }
     // Faixa de nomes desliza com o rolar
