@@ -1,35 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -10 80 74" width="80" height="74" role="img" aria-label="Coroa do Ateliê Josiane Aguilar">
-<defs>
-<linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4dea2"/><stop offset=".45" stop-color="#c9a35e"/><stop offset="1" stop-color="#7d5b1d"/></linearGradient>
-<linearGradient id="ouroH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6624"/><stop offset=".3" stop-color="#e9cf8e"/><stop offset=".55" stop-color="#c9a35e"/><stop offset="1" stop-color="#7d5b1d"/></linearGradient>
-<radialGradient id="veludo" cx=".42" cy=".35" r=".7"><stop offset="0" stop-color="#b42a4c"/><stop offset=".6" stop-color="#8b1735"/><stop offset="1" stop-color="#5a0d22"/></radialGradient>
-<radialGradient id="cristal" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#ece4d8"/><stop offset="1" stop-color="#a89a88"/></radialGradient>
-<radialGradient id="rubi" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#e0607e"/><stop offset=".6" stop-color="#8b1735"/><stop offset="1" stop-color="#4a0a1b"/></radialGradient>
-<radialGradient id="esfera" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fbeec6"/><stop offset=".5" stop-color="#c9a35e"/><stop offset="1" stop-color="#6b4e16"/></radialGradient>
-</defs>
-<!-- veludo entre os arcos -->
-<path d="M12 50C6 34 18 16 40 14C62 16 74 34 68 50Z" fill="url(#veludo)"/>
-<!-- arcos de ouro -->
-<g fill="none" stroke="url(#ouro)" stroke-width="4" stroke-linecap="round">
-<path d="M12 50C6 34 18 16 40 14"/><path d="M68 50C74 34 62 16 40 14"/>
-<path d="M27 50C24 34 30 20 40 14"/><path d="M53 50C56 34 50 20 40 14"/>
-<path d="M40 50V14"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Coroa">
+<g fill="none" stroke="#a8823f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 1.5v11M35.5 6h9"/>
+<circle cx="40" cy="17" r="4.5"/>
+<path d="M12 57C8 40 20 25.5 40 21.5C60 25.5 72 40 68 57"/>
+<path d="M26 57C23.5 42 30 29.5 40 21.5M54 57C56.5 42 50 29.5 40 21.5M40 21.5V57"/>
+<rect x="8.5" y="57" width="63" height="10.5" rx="1.5"/>
+<path d="M5.5 72h69"/>
+<path d="M8.5 62.2C4.2 62.6 2 59.6 3.6 57.6C5 55.9 7.6 57 6.9 58.9"/>
+<path d="M71.5 62.2C75.8 62.6 78 59.6 76.4 57.6C75 55.9 72.4 57 73.1 58.9"/>
 </g>
-<!-- pérolas sobre os arcos -->
-<g fill="none" stroke="#fff8ea" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="0 5" opacity=".95">
-<path d="M12 50C6 34 18 16 40 14"/><path d="M68 50C74 34 62 16 40 14"/>
-<path d="M27 50C24 34 30 20 40 14"/><path d="M53 50C56 34 50 20 40 14"/>
-<path d="M40 48V16"/>
-</g>
-<!-- aro com pedraria -->
-<rect x="7" y="47" width="66" height="11" rx="3" fill="url(#ouroH)"/>
-<rect x="7" y="47" width="66" height="11" rx="3" fill="none" stroke="#6b4e16" stroke-width=".6" opacity=".6"/>
-<circle cx="18" cy="52.5" r="3.3" fill="url(#cristal)"/><circle cx="40" cy="52.5" r="3.6" fill="url(#cristal)"/><circle cx="62" cy="52.5" r="3.3" fill="url(#cristal)"/>
-<ellipse cx="29" cy="52.5" rx="2.4" ry="3.1" fill="url(#rubi)"/><ellipse cx="51" cy="52.5" rx="2.4" ry="3.1" fill="url(#rubi)"/>
-<g fill="#fff"><circle cx="17" cy="51.4" r=".9"/><circle cx="39" cy="51.3" r="1"/><circle cx="61" cy="51.4" r=".9"/></g>
-<rect x="5" y="58" width="70" height="3.2" rx="1.6" fill="#8a6624"/>
-<!-- esfera e cruz -->
-<circle cx="40" cy="8.5" r="5.2" fill="url(#esfera)"/>
-<circle cx="38.4" cy="6.9" r="1.3" fill="#fff" opacity=".8"/>
-<path d="M40 -8.5V3M36 -4.5H44" stroke="url(#ouro)" stroke-width="2.2" stroke-linecap="round"/>
+<g fill="#a8823f"><circle cx="18" cy="62.2" r="1.7"/><circle cx="29" cy="62.2" r="1.7"/><circle cx="51" cy="62.2" r="1.7"/><circle cx="62" cy="62.2" r="1.7"/><path d="M40 59l3.2 3.2L40 65.4l-3.2-3.2z"/></g>
 </svg>

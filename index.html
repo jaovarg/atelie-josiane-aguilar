@@ -84,12 +84,12 @@
 .arco__revela { stroke: #fff; stroke-width: 34; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2s cubic-bezier(.45,.05,.2,1) .6s; }
 .is-pronto .arco__fio, .is-pronto .arco__revela { stroke-dashoffset: 0; }
 .arco__contas path { stroke-linecap: round; stroke-dasharray: 0 16; }
-.arco__engaste { stroke: #a8823f; stroke-width: 9.5; }
-.arco__luz { stroke: #e6c886; stroke-width: 7; }
-.arco__pedra { stroke: #f4efe7; stroke-width: 5; }
-.arco__perola-aro { stroke: #c9b48e; stroke-width: 5.6; stroke-dashoffset: -8; }
-.arco__perola { stroke: #fffaf2; stroke-width: 4.2; stroke-dashoffset: -8; }
-.hero__coroa { position: absolute; left: 50%; top: -30px; width: 92px; translate: -50% -80%; z-index: 2; opacity: 0; transform: translateY(-16px); transition: opacity .9s ease 1.5s, transform 1.2s cubic-bezier(.16,1,.3,1) 1.5s; }
+.arco__engaste { stroke: #b08a45; stroke-width: 9.4; }
+.arco__luz { stroke: var(--fundo); stroke-width: 7; }
+.arco__pedra { stroke: #b08a45; stroke-width: 2.6; }
+.arco__perola-aro { stroke: #b08a45; stroke-width: 3.2; stroke-dashoffset: -8; }
+.arco__perola { display: none; }
+.hero__coroa { position: absolute; left: 50%; top: -30px; width: 84px; translate: -50% -86%; z-index: 2; opacity: 0; transform: translateY(-16px); transition: opacity .9s ease 1.5s, transform 1.2s cubic-bezier(.16,1,.3,1) 1.5s; }
 .is-pronto .hero__coroa { opacity: 1; transform: none; }
 .hero__legenda { margin-top: var(--espaco-4); display: flex; justify-content: space-between; gap: var(--espaco-4); }
 .hero__rolar { position: absolute; left: var(--espaco-8); bottom: var(--espaco-6); display: flex; align-items: center; gap: var(--espaco-3); color: var(--tinta-suave); }
@@ -150,9 +150,9 @@
 .citacao__frase span { opacity: .14; transition: opacity .25s linear; }
 .citacao__frase .ouro { color: var(--ouro-claro); }
 .citacao .aj-filete { color: var(--ouro-claro); margin: var(--espaco-7) auto 0; }
-.citacao::before, .citacao::after, .rodape::before { content: ""; position: absolute; left: 0; right: 0; height: 20px; background: var(--pedraria) repeat-x 0 50% / 24px 20px; pointer-events: none; }
-.citacao::before, .rodape::before { top: 16px; }
-.citacao::after { bottom: 16px; }
+.rodape::before { content: ""; position: absolute; left: 0; right: 0; height: 20px; background: var(--pedraria) repeat-x 0 50% / 24px 20px; pointer-events: none; }
+.rodape::before { top: 16px; }
+.citacao { background-color: var(--fundo-profundo); background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><g fill='none' stroke='%23dcc28a' stroke-linecap='round' transform='rotate(0 48 48)'><path d='M1 95V1H95' stroke-width='1.1' opacity='.75'/><path d='M9 62V9H62' stroke-width='.8' opacity='.5'/><path d='M18 14l4 4-4 4-4-4z' stroke-width='.9' opacity='.75'/><path d='M95 1c4.5 0 5 6 .5 6.5M1 95c0 4.5 6 5 6.5.5' stroke-width='.9' opacity='.6'/></g></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><g fill='none' stroke='%23dcc28a' stroke-linecap='round' transform='rotate(90 48 48)'><path d='M1 95V1H95' stroke-width='1.1' opacity='.75'/><path d='M9 62V9H62' stroke-width='.8' opacity='.5'/><path d='M18 14l4 4-4 4-4-4z' stroke-width='.9' opacity='.75'/><path d='M95 1c4.5 0 5 6 .5 6.5M1 95c0 4.5 6 5 6.5.5' stroke-width='.9' opacity='.6'/></g></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><g fill='none' stroke='%23dcc28a' stroke-linecap='round' transform='rotate(270 48 48)'><path d='M1 95V1H95' stroke-width='1.1' opacity='.75'/><path d='M9 62V9H62' stroke-width='.8' opacity='.5'/><path d='M18 14l4 4-4 4-4-4z' stroke-width='.9' opacity='.75'/><path d='M95 1c4.5 0 5 6 .5 6.5M1 95c0 4.5 6 5 6.5.5' stroke-width='.9' opacity='.6'/></g></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><g fill='none' stroke='%23dcc28a' stroke-linecap='round' transform='rotate(180 48 48)'><path d='M1 95V1H95' stroke-width='1.1' opacity='.75'/><path d='M9 62V9H62' stroke-width='.8' opacity='.5'/><path d='M18 14l4 4-4 4-4-4z' stroke-width='.9' opacity='.75'/><path d='M95 1c4.5 0 5 6 .5 6.5M1 95c0 4.5 6 5 6.5.5' stroke-width='.9' opacity='.6'/></g></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='88' height='88'><g fill='none' stroke='%23dcc28a' stroke-width='.7' opacity='.075'><circle cx='0' cy='0' r='44'/><circle cx='88' cy='0' r='44'/><circle cx='0' cy='88' r='44'/><circle cx='88' cy='88' r='44'/><circle cx='44' cy='44' r='44'/></g></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .78 0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>"); background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat, repeat; background-size: 96px 96px, 96px 96px, 96px 96px, 96px 96px, 88px 88px, auto; background-position: left 28px top 28px, right 28px top 28px, left 28px bottom 28px, right 28px bottom 28px, center, 0 0; }
 .citacao__assina { font-family: var(--font-assinatura); font-size: 44px; color: var(--ouro-claro); margin-top: var(--espaco-5); }
 
 /* ---------- Sobre ---------- */
@@ -239,6 +239,7 @@
   .encomendas__grade { grid-template-columns: 1fr; }
   .rodape__grade { grid-template-columns: 1fr; }
   .intro__nome { font-size: 52px; }
+  .citacao { background-size: 64px 64px, 64px 64px, 64px 64px, 64px 64px, 88px 88px, auto; background-position: left 14px top 14px, right 14px top 14px, left 14px bottom 14px, right 14px bottom 14px, center, 0 0; }
 }
 /* Celular: revelações curtas, para nada parecer sumido numa rolagem rápida */
 @media (max-width: 900px) {
@@ -317,7 +318,7 @@
           <path class="arco__perola-aro" data-k="9.5"/><path class="arco__perola" data-k="9.5"/>
         </g>
       </svg>
-      <img class="hero__coroa" src="img/coroa.svg" width="80" height="74" alt="">
+      <img class="hero__coroa" src="img/coroa.svg" width="80" height="80" alt="">
       <p class="hero__legenda aj-dado" data-r style="--i:6"><span>Presépio do anjo</span><span>pintado à mão</span></p>
     </div>
 
@@ -403,7 +404,7 @@
     <div class="s-wrap">
       <img class="citacao__simbolo" src="img/simbolo-marfim.svg" alt="">
       <p class="citacao__frase" id="frase">Transformando amor<br> em <span class="ouro">arte</span> e <span class="ouro">fé.</span></p>
-      <div class="aj-filete aj-filete--coroa aj-filete--centro"><img class="aj-coroa" src="img/coroa.svg" width="80" height="74" alt=""></div>
+      <div class="aj-filete aj-filete--coroa aj-filete--centro"><img class="aj-coroa" src="img/coroa-clara.svg" width="80" height="80" alt=""></div>
       <p class="citacao__assina">Josiane Aguilar</p>
     </div>
   </section>

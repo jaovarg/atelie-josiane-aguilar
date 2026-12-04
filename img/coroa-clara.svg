@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="Coroa">
+<g fill="none" stroke="#dcc28a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 1.5v11M35.5 6h9"/>
+<circle cx="40" cy="17" r="4.5"/>
+<path d="M12 57C8 40 20 25.5 40 21.5C60 25.5 72 40 68 57"/>
+<path d="M26 57C23.5 42 30 29.5 40 21.5M54 57C56.5 42 50 29.5 40 21.5M40 21.5V57"/>
+<rect x="8.5" y="57" width="63" height="10.5" rx="1.5"/>
+<path d="M5.5 72h69"/>
+<path d="M8.5 62.2C4.2 62.6 2 59.6 3.6 57.6C5 55.9 7.6 57 6.9 58.9"/>
+<path d="M71.5 62.2C75.8 62.6 78 59.6 76.4 57.6C75 55.9 72.4 57 73.1 58.9"/>
+</g>
+<g fill="#dcc28a"><circle cx="18" cy="62.2" r="1.7"/><circle cx="29" cy="62.2" r="1.7"/><circle cx="51" cy="62.2" r="1.7"/><circle cx="62" cy="62.2" r="1.7"/><path d="M40 59l3.2 3.2L40 65.4l-3.2-3.2z"/></g>
+</svg>
